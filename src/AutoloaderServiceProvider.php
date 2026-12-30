@@ -7,6 +7,8 @@ use Nip\Container\ServiceProviders\Providers\AbstractSignatureServiceProvider;
 /**
  * Class AutoloaderServiceProvider
  * @package ByTIC\Autoloader
+ *
+ * @deprecated Composer loads the classes, remove this package. There is no replacement.
  */
 class AutoloaderServiceProvider extends AbstractSignatureServiceProvider
 {

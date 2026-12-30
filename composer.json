@@ -1,5 +1,6 @@
 {
   "name": "bytic/autoloader",
+  "abandoned": true,
   "description": "Autoloader component for bytic",
   "authors": [
     {
